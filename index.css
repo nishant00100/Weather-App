@@ -1,0 +1,221 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    /* font-size: 16px; */
+}
+
+.container {
+    height: 100vh;
+    width: 100vw;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #bfecf7;
+    
+}
+
+.cont2 {
+    width: 40%;
+    height: 490px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 40px;
+    /* justify-content: space-evenly; */
+    background-color: rgb(197 247 255);
+    border-radius: 27px;
+}
+
+.title {
+    margin-top: 16px;
+}
+
+#city {
+    width: 300px;
+    height: 40px;
+    padding: 0 10px;
+    border-radius: 25px;
+    border: 2px solid rgb(108, 106, 106);
+    font-size: 16px;
+    background-color: #80808000;
+}
+
+#srch {
+    height: 40px;
+    width: 85px;
+    border-radius: 8px;
+    font-size: 16px;
+    box-shadow: 0px 1px 2px #0000006b;
+}
+
+
+#srch:hover {
+    background-color: #d6f3ec61;
+
+}
+
+.serach1 {
+    display: flex;
+    gap: 16px;
+}
+
+.flex-align-center {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.wetherApp {
+    gap: 30px;
+}
+
+.input {
+
+    gap: 16px;
+}
+
+.currentLocation {
+    width: 60%;
+    border: 2px solid rgb(108, 106, 106);
+    height: 40px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 26px;
+    font-size: large;
+}
+
+.currentLocation:hover{
+    cursor: pointer;
+    background-color: #bfecf7;
+}
+
+.output {
+    gap: 30px;
+}
+
+.temp {
+    line-height: 45px;
+}
+
+.temp>p:nth-child(1) {
+    font-size: 35px;
+}
+
+.temp>p:nth-child(2) {
+    font-size: larger;
+}
+
+.wph {
+    display: flex;
+    gap: 100px;
+
+}
+.wph1 {
+    display: flex;
+    gap: 40px;
+
+}
+
+
+.x>p:nth-child(1) {
+    font-size: larger;
+}
+
+
+.loader {
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    position: relative;
+    animation: rotate 1s linear infinite
+}
+
+.loader::before,
+.loader::after {
+    content: "";
+    box-sizing: border-box;
+    position: absolute;
+    inset: 0px;
+    border-radius: 50%;
+    border: 5px solid #FFF;
+    animation: prixClipFix 2s linear infinite;
+}
+
+.loader::after {
+    transform: rotate3d(90, 90, 0, 180deg);
+    border-color: #FF3D00;
+}
+
+@keyframes rotate {
+    0% {
+        transform: rotate(0deg)
+    }
+
+    100% {
+        transform: rotate(360deg)
+    }
+}
+
+@keyframes prixClipFix {
+    0% {
+        clip-path: polygon(50% 50%, 0 0, 0 0, 0 0, 0 0, 0 0)
+    }
+
+    50% {
+        clip-path: polygon(50% 50%, 0 0, 100% 0, 100% 0, 100% 0, 100% 0)
+    }
+
+    75%,
+    100% {
+        clip-path: polygon(50% 50%, 0 0, 100% 0, 100% 100%, 100% 100%, 100% 100%)
+    }
+}
+
+
+
+
+.ripple-button {
+      position: relative;
+      overflow: hidden;
+      padding: 15px 30px;
+      /* background-color: #4CAF50; */
+      /* color: white; */
+      border: none;
+      border-radius: 8px;
+      font-size: 18px;
+      cursor: pointer;
+      outline: none;
+
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .ripple {
+      position: absolute;
+      width: 100px;
+      height: 100px;
+      background: rgba(103, 101, 101, 0.2);
+      filter: blur(4px); /* blurred circle */
+      border-radius: 50%;
+      transform: scale(0);
+      animation: ripple-animation 800ms ease-out;
+      pointer-events: none;
+      z-index: 1;
+    }
+
+    @keyframes ripple-animation {
+      to {
+        transform: scale(3);
+        opacity: 0;
+      }
+    }

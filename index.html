@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather App - How is weather in your city?</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+
+<body>
+    <div class="container">
+        <div class="cont2 ">
+            <h1 class="title">Weather App</h1>
+            <div class="wetherApp flex-align-center">
+                <div class="input flex-align-center">
+                    <div class="serach1">
+                        <input type="search" id="city" placeholder="Enter the city_name...">
+                        <!-- <button id="srch">Search</button> -->
+                        <button id="srch" class="ripple-button" onclick="createRipple(event)">Search</button>
+                    </div>
+
+                    <div class="or">OR</div>
+
+                    <div class="currentLocation">
+                        Use my current location
+                    </div>
+                </div>
+
+                <div class="o2 ">
+                    <span class="loader" style="display: none;"></span>
+                    <div class="output flex-align-center">
+                        <div class="temp flex-align-center">
+                            <p class="temperature">23 deg Celcious</p>
+                            <p class="temp_city">New Delhi</p>
+
+                        </div>
+                        <div class="wph">
+                            <div class="wind x flex-align-center">
+                                <p>Wind</p>
+                                <p class="hawa">5</p>
+                            </div>
+                            <div class=" x flex-align-center">
+                                <p>Pressure</p>
+                                <p class="pressure">5 hPa</p>
+                            </div>
+                            <div class="Humidity x flex-align-center">
+                                <p>Humidity</p>
+                                <p class="humidity">5</p>
+                            </div>
+                        </div>
+                        <div class="">
+
+                            <ul class="wph1">
+                                <li class="" >
+                                    <span id="broken-c">clouds</span>
+                                </li>
+                                <li class="flex">
+                                    <span style="font-weight: 600;">Feels : </span><span class="Feels">40 deg</span>
+                                </li>
+                                <li class="flex" >
+                                    <span style="font-weight: 600;" >Sea_level :</span> <span class="sea">998</span>
+                                </li>
+                            </ul>
+                            <!-- <div class="flex-align-center">
+                                <p class="bronken-c">Wind</p>
+                            </div>
+                            <div class=" x flex-align-center">
+                                <p>Pressure</p>
+                            </div>
+                            <div class="Humidity x flex-align-center">
+                                <p>Humidity</p>
+                            </div> -->
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="index.js"></script>
+</body>
+
+</html>
